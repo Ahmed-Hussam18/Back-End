@@ -466,7 +466,7 @@
       "rating": 4.9,
       "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rolex-Submariner.jpg",
       "description": "Iconic luxury dive watch",
-      "stock": 0,
+      "stock": 5,
       "specs": {
         "Case": "41mm Oystersteel",
         "Movement": "Perpetual, mechanical, self-winding",
