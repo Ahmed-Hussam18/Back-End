@@ -409,19 +409,19 @@
     },
     {
       "id": 24,
-      "name": "Steam Deck OLED",
+      "name": "GPD Win",
       "category": "Gaming",
-      "price": 549,
-      "rating": 4.8,
-      "image": "https://images.unsplash.com/photo-1602524206684-88c5ff7de51f?w=500",
-      "description": "Handheld gaming PC with OLED display",
-      "stock": 25,
+      "price": 399,
+      "rating": 4.2,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/GPD_Win.png",
+      "description": "Portable Windows gaming console",
+      "stock": 20,
       "specs": {
-        "CPU": "Custom AMD APU (Zen 2 + RDNA 2)",
-        "RAM": "16GB LPDDR5",
-        "Display": "7.4-inch OLED (800p)",
-        "Storage": "256GB / 512GB SSD",
-        "OS": "SteamOS 3"
+        "APU": "Intel Atom x7-Z8700",
+        "RAM": "4GB LPDDR3",
+        "Display": "5.5-inch Touchscreen",
+        "Controls": "Integrated Gamepad + Keyboard",
+        "OS": "Windows 10"
       }
     },
     {
