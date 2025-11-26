@@ -409,19 +409,19 @@
     },
     {
       "id": 24,
-      "name": "GPD Win",
+      "name": "PlayStation 4",
       "category": "Gaming",
-      "price": 399,
-      "rating": 4.2,
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/GPD_Win.png",
-      "description": "Portable Windows gaming console",
-      "stock": 20,
+      "price": 299,
+      "rating": 4.6,
+      "image": "https://i.ebayimg.com/images/g/PtAAAOSwDU5itvy7/s-l1600.webp",
+      "description": "Powerful gaming console with exclusive titles",
+      "stock": 35,
       "specs": {
-        "APU": "Intel Atom x7-Z8700",
-        "RAM": "4GB LPDDR3",
-        "Display": "5.5-inch Touchscreen",
-        "Controls": "Integrated Gamepad + Keyboard",
-        "OS": "Windows 10"
+        "Processor": "AMD x86-64 Jaguar",
+        "GPU": "AMD Radeon",
+        "Storage": "500GB / 1TB SSD",
+        "Resolution": "Up to 4K",
+        "Media": "Blu-ray & DVD Drive"
       }
     },
     {
