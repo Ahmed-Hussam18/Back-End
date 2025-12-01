@@ -12,7 +12,9 @@
       "email": "fouda1962006@gmail.com",
       "password": "$2a$10$mLINPa.VMCcllQWE0PpCfemWDtuDZ7XSA8S/okggZL1HftaT3awhC",
       "name": "Omar",
-      "id": 2
+      "id": 2,
+      "phone": "",
+      "address": ""
     }
   ],
   "products": [
